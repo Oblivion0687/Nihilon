@@ -1,58 +1,109 @@
-<p align="center"><img src="Nihilon-512.png" width="128" alt="Nihilon"></p>
+<p align="center"><img src="Nihilon-512.png" width="128" alt="Nihilon logo"></p>
 
 <h1 align="center">Nihilon</h1>
 
-<p align="center">Un browser per Windows leggero e curato nell'aspetto · A lightweight, good-looking browser for Windows</p>
+<p align="center">
+  <strong>A lightweight, beautifully crafted web browser for Windows.</strong><br>
+  Designed and developed in Italy 🇮🇹
+</p>
+
+<p align="center">
+  <a href="https://github.com/Oblivion0687/Nihilon/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Oblivion0687/Nihilon?label=latest&color=7c4dff"></a>
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078d4">
+  <img alt="Architecture" src="https://img.shields.io/badge/arch-x64-555">
+  <img alt="Engine" src="https://img.shields.io/badge/engine-WebView2%20(Chromium)-2ea44f">
+  <a href="https://github.com/Oblivion0687/Nihilon/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Oblivion0687/Nihilon/total?color=555"></a>
+</p>
 
 ---
 
-## Italiano
+## About
 
-**Nihilon** è un browser per Windows 10 e 11 basato sul motore WebView2 di Microsoft (lo stesso di Edge).
+**Nihilon** is an independent desktop browser for Windows 10 and 11, built with .NET and WPF on top of
+Microsoft's WebView2 engine, the same Chromium-based engine that powers Microsoft Edge.
 
-- Temi, colore d'accento, animazioni curate e mod per personalizzare l'aspetto
-- Pagina iniziale con sfondi animati, orologio, siti più visitati e meteo
-- Poca memoria: le schede che non usi vanno in pausa o si scaricano da sole; Gestione attività con Maiusc+Esc
-- Barra laterale con app di messaggistica e lettore musicale
-- Estensioni del Chrome Web Store e dei componenti aggiuntivi di Edge
-- Schede affiancate, gruppi di schede, sessioni salvate, modalità lettura
-- Pannello di Claude (facoltativo: serve [Claude Code](https://claude.com/claude-code) con un proprio abbonamento)
+It aims to combine a polished, highly customizable interface with a small memory footprint.
 
-I tuoi dati (cronologia, preferiti, schede) restano sul tuo PC.
+Nihilon is designed and developed in Italy by an independent Italian developer.
 
-### Installazione
+> **Language:** the user interface is currently available in **Italian only**.
 
-1. Scarica `Nihilon-Setup-<versione>.exe` da **Releases** (a destra in questa pagina).
-2. Aprilo. Windows può mostrare "Windows ha protetto il PC", perché il file non ha una firma digitale a pagamento:
-   clicca **Ulteriori informazioni** › **Esegui comunque**.
-3. Non servono permessi di amministratore. Il motore WebView2 è già incluso in Windows 11; su Windows 10, se manca,
-   l'installazione ti porta alla pagina di Microsoft per scaricarlo.
+## Features
 
-Per disinstallare: Impostazioni di Windows › App › Nihilon. Alla fine ti chiede se cancellare anche i tuoi dati.
+**Look and feel**
+- Themes, a custom accent color, smooth animations and mods that restyle the whole browser
+- A start page with animated backgrounds, your own images or videos, a clock, top sites and weather
+- A background history: switch back to any of your last 12 backgrounds in one click
+- Custom interface sounds, including your own audio files
 
-Per controllare che il file scaricato sia quello originale, confronta il suo codice SHA-256
-(PowerShell: `Get-FileHash .\Nihilon-Setup-<versione>.exe`) con quello scritto nella pagina della versione.
+**Performance**
+- Inactive tabs are paused or unloaded automatically to save memory
+- A configurable memory limit, and a built-in task manager (`Shift+Esc`)
+- Optional hardware acceleration toggle
+
+**Browsing**
+- Extensions from the Chrome Web Store and Microsoft Edge Add-ons
+- Split view, tab groups, saved sessions and reader mode
+- Private windows (`Ctrl+Shift+N`), with per-extension private mode permission
+- Address bar suggestions with inline autocompletion
+- Per-site zoom and a full download manager
+- Import from Opera GX, Opera, Brave, Chrome, Edge and Firefox (bookmarks, tabs and extensions)
+
+**Built in**
+- A sidebar with messaging apps and a music player, which can be detached as a floating mini player
+- Automatic, digitally signed updates
+- Can be set as the default browser for links and for `.html` and `.pdf` files
+- An optional Claude panel (requires [Claude Code](https://claude.com/claude-code) and your own subscription)
+
+## Privacy
+
+Your browsing data (history, bookmarks, open tabs and settings) is stored locally on your PC.
+Nihilon does not require an account.
+
+## Installation
+
+1. Download the latest `Nihilon-Setup-<version>.exe` from the
+   [**Releases**](https://github.com/Oblivion0687/Nihilon/releases/latest) page.
+2. Run the installer. No administrator rights are required.
+3. The installer is not code-signed, so Windows SmartScreen may show
+   *"Windows protected your PC"*. Click **More info** › **Run anyway**.
+
+**Requirements:** Windows 10 (version 1809 or later) or Windows 11, 64-bit.
+The WebView2 Runtime is already included in Windows 11. On Windows 10, the installer guides you to
+Microsoft's download page if it is missing.
+
+### Updates
+
+Nihilon updates itself. It downloads new versions in the background and installs them when you close
+the browser. Every update is digitally signed, and Nihilon only installs updates that carry a valid Nihilon
+signature. You can choose to be asked first, or turn updates off, in **Settings › About**.
+
+### Verifying your download
+
+Each release lists the SHA-256 checksum of its installer. To check it, run this in PowerShell:
+
+```powershell
+Get-FileHash .\Nihilon-Setup-<version>.exe -Algorithm SHA256
+```
+
+The result must match the checksum shown on the release page.
+
+### Uninstalling
+
+Open **Windows Settings › Apps › Installed apps**, find **Nihilon** and choose **Uninstall**.
+The uninstaller asks whether to delete your personal data too.
+
+## Release assets
+
+| File | Purpose |
+|---|---|
+| `Nihilon-Setup-<version>.exe` | The installer. This is the only file you need to download. |
+| `aggiornamento.json`, `aggiornamento.json.sig` | Update manifest and its signature, used by the built-in updater. |
 
 ---
 
-## English
-
-**Nihilon** is a browser for Windows 10 and 11, built on Microsoft's WebView2 engine (the same as Edge).
-The interface is in Italian.
-
-- Themes, accent colour, smooth animations and mods
-- Start page with animated backgrounds, clock, top sites and weather
-- Low memory use: background tabs pause or unload by themselves; task manager with Shift+Esc
-- Sidebar with messaging apps and a music player
-- Extensions from the Chrome Web Store and Edge Add-ons
-- Split view, tab groups, saved sessions, reader mode
-- Optional Claude panel (requires [Claude Code](https://claude.com/claude-code) and your own subscription)
-
-Your data (history, bookmarks, tabs) stays on your PC.
-
-**Install:** download `Nihilon-Setup-<version>.exe` from **Releases** and run it. The file is not code-signed, so
-Windows SmartScreen may warn you: click **More info** › **Run anyway**. No administrator rights needed.
-
----
-
-Nihilon is an independent project. It is not affiliated with Opera, Microsoft, Google or Anthropic.
+<p align="center">
+  Made with care in Italy 🇮🇹<br>
+  <sub>Nihilon is an independent project and is not affiliated with Opera, Microsoft, Google or Anthropic.
+  All trademarks belong to their respective owners.</sub>
+</p>
