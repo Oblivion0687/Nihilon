@@ -26,7 +26,7 @@ It aims to combine a polished, highly customizable interface with a small memory
 
 Nihilon is designed and developed in Italy by an independent Italian developer.
 
-> **Language:** the user interface is currently available in **Italian only**.
+> **Language:** the user interface is available in **English** and **Italian** (since version 0.11.0). New installations start in the language of Windows; you can change it any time in *Settings › General › Language*.
 
 ## Features
 
