@@ -100,6 +100,15 @@ The uninstaller asks whether to delete your personal data too.
 | `Nihilon-Setup-<version>.exe` | The installer. This is the only file you need to download. |
 | `aggiornamento.json`, `aggiornamento.json.sig` | Update manifest and its signature, used by the built-in updater. |
 
+## License
+
+Nihilon is free to download and use, but it is **not open source**. Copyright © 2026 Oblivion0687, all rights reserved.
+Decompiling, modifying, redistributing or selling Nihilon is not allowed: please share the link to this page instead
+of the installer. See [LICENSE](LICENSE) for the full terms.
+
+Nihilon includes third-party components (.NET, Microsoft WebView2 SDK, SQLite, Mozilla Readability) that keep their own
+licenses: they are listed in `THIRD-PARTY-NOTICES.txt` and in the `licenses` folder installed with Nihilon.
+
 ---
 
 <p align="center">
