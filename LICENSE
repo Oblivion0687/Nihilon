@@ -1,0 +1,92 @@
+NIHILON - END USER LICENSE AGREEMENT
+
+Copyright (c) 2026 Oblivion0687, the author of Nihilon. All rights reserved.
+
+Please read this agreement before installing or using Nihilon. By installing,
+copying or using Nihilon you agree to these terms. If you do not agree, do not
+install or use it.
+
+1. DEFINITIONS
+   "Nihilon" (the "Software") means the Nihilon web browser for Windows, its
+   installer, updates, program files, embedded scripts, graphics, icons,
+   sounds, texts and documentation, published by the Author at
+   https://github.com/Oblivion0687/Nihilon.
+   "Author" means the copyright holder named above.
+
+2. LICENSE GRANT
+   The Author grants you a free, personal, non-exclusive, non-transferable and
+   revocable license to download, install and use the Software on computers
+   you own or control, for personal or internal use.
+
+3. RESTRICTIONS
+   Except where applicable law expressly allows it despite this limitation,
+   you may NOT:
+   a) decompile, disassemble, reverse engineer or otherwise attempt to derive
+      the source code, structure or algorithms of the Software;
+   b) modify, translate, adapt or create derivative works based on the
+      Software or any part of it, including its embedded scripts;
+   c) copy the Software, except for installing it as described in section 2
+      and for normal backups of your own computer;
+   d) redistribute, publish, share, sell, rent, lend, sublicense or otherwise
+      make the Software available to others, including on websites, file
+      sharing services or app stores; others must download it from the official
+      page above;
+   e) remove, alter or hide any copyright notice, trademark, name or logo of the
+      Software;
+   f) use the name "Nihilon" or its logo for another product, or present a
+      modified copy as the original;
+   g) bypass or disable the verification of updates or any other technical
+      protection of the Software.
+
+4. OWNERSHIP
+   The Software is licensed, not sold. The Author keeps all rights, title and
+   interest in the Software, including all intellectual property rights. All
+   rights not expressly granted in this agreement are reserved.
+
+5. THIRD-PARTY COMPONENTS
+   The Software includes components owned by third parties (for example the
+   .NET runtime, the Microsoft WebView2 SDK, SQLite and Mozilla Readability).
+   Those components are licensed under their own terms, listed in
+   THIRD-PARTY-NOTICES.txt and in the "licenses" folder installed with the
+   Software. Nothing in this agreement limits your rights under those licenses
+   for those components. The Software uses the Microsoft Edge WebView2 Runtime,
+   which is licensed to you by Microsoft under Microsoft's own terms.
+   Websites, browser extensions and online services you use through the
+   Software are provided by their owners under their own terms.
+
+6. UPDATES
+   The Software can check for, download and install updates from the official
+   page. You can change this behavior in the Software's settings. Updates are
+   covered by this agreement unless they come with different terms.
+
+7. PRIVACY
+   Your browsing data (history, bookmarks, settings, site logins) is stored
+   locally on your computer. The Software contacts online services only to
+   provide its features (for example web pages you visit, update checks,
+   weather, song lyrics and the extension store).
+
+8. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. YOU USE THE SOFTWARE
+   AT YOUR OWN RISK.
+
+9. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+   CONNECTION WITH THE SOFTWARE OR THE USE OF OR OTHER DEALINGS IN THE
+   SOFTWARE, INCLUDING LOSS OF DATA. Nothing in this agreement limits liability
+   that cannot be limited under applicable law, or your rights as a consumer.
+
+10. TERMINATION
+    This license ends automatically if you break any of its terms. When it
+    ends, you must stop using the Software and delete all copies of it.
+
+11. GOVERNING LAW
+    This agreement is governed by the laws of Italy, without prejudice to any
+    mandatory consumer protection rules of the country where you live.
+
+12. CONTACT
+    Questions about this agreement can be asked through the official page:
+    https://github.com/Oblivion0687/Nihilon
